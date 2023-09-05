@@ -23,7 +23,15 @@ it should be like this: (picture)
 you will find the newly created profile in that. mine is named "user_js" 
 
 Step 3: download the compiled folder from the release of my repo. Open its contents.
-Put the prefcleaner.bin, updater.bin, and user.js into that folder (with the name "userjs"). Dont bother if there is something already in it. just put in these 3.
+Put the prefcleaner.bat, updater.bat, and user.js into that folder (with the name "userjs"). Dont bother if there is something already in it. just put in these 3.
 
 
 ----------------------------------------
+Now, you should put into the file named user-override.js (coming soon)
+!!Close firefox, read this page from phone or something else!!
+
+Step 4: Assuming you have these items: "user.js" , "prefcleaner.bat" , "updater.bat" and "user-override.js" in 1 folder.
+Run "updater.bat" in the folder. That will make all the "overrides" take action. 
+
+Step 5: run prefsCleaner.bat
+(if any of it fails, run the .bat as administrator).
